@@ -1,6 +1,6 @@
 {
     "login": "StackOverflowIsBetterThanAnyAI",
-    "generatedAt": "2026-11-29T12:18:58.429Z",
+    "generatedAt": "2026-11-30T14:06:01.739Z",
     "unit": "lines changed (added + deleted)",
     "repositories": 52,
     "months": {
@@ -205,8 +205,8 @@
             "PHP": 25,
             "Shell": 129,
             "SQL": 8,
-            "C": 349,
-            "C++": 2174
+            "C": 8748,
+            "C++": 2685
         }
     }
 }
