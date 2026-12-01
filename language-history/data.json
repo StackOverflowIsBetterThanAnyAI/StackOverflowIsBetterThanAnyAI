@@ -1,6 +1,6 @@
 {
     "login": "StackOverflowIsBetterThanAnyAI",
-    "generatedAt": "2026-11-30T14:06:01.739Z",
+    "generatedAt": "2026-12-01T21:41:30.212Z",
     "unit": "lines changed (added + deleted)",
     "repositories": 52,
     "months": {
@@ -197,16 +197,19 @@
         },
         "2026-11": {
             "JavaScript": 6315,
-            "TypeScript": 55679,
-            "CSS": 916,
+            "TypeScript": 55967,
+            "CSS": 928,
             "HTML": 1572,
             "Python": 901,
             "Dockerfile": 21,
             "PHP": 25,
             "Shell": 129,
             "SQL": 8,
-            "C": 8748,
-            "C++": 2685
+            "C": 10485,
+            "C++": 3003
+        },
+        "2026-12": {
+            "TypeScript": 170
         }
     }
 }
