@@ -45,7 +45,7 @@ How often my npm packages are downloaded per month:
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="npm-downloads/downloads-dark.svg" />
-    <img src="npm-downloads/downloads-light.svg" alt="Stacked bar chart of the monthly npm downloads of my packages, Feb 2024 to Nov 2026. 1,680 downloads in the last 30 days, 26,519 in total: prettier-es5 18,923, fetch-loading 4,822, wcag-compliant-accessible-library 1,566, accessible-color-contrast 1,208. Busiest month: Nov 2026 with 1,852 downloads." width="100%" />
+    <img src="npm-downloads/downloads-light.svg" alt="Stacked bar chart of the monthly npm downloads of my packages, Feb 2024 to Nov 2026. 1,597 downloads in the last 30 days, 26,519 in total: prettier-es5 18,923, fetch-loading 4,822, wcag-compliant-accessible-library 1,566, accessible-color-contrast 1,208. Busiest month: Nov 2026 with 1,852 downloads." width="100%" />
 </picture>
 
 <!-- NPM_DOWNLOADS:end -->
