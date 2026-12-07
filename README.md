@@ -80,7 +80,7 @@ How often my npm packages are downloaded per month:
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="github-stats/stats-dark.svg" />
-    <img src="github-stats/stats-light.svg" alt="My GitHub statistics, all time since Jul 2023: Stars earned: 109, Commits: 5,566, Pull requests: 169, Issues: 224, Pull request reviews: 1,658, Contributed to (repositories): 58. Rank A (Top 15 %), calculated like on github-readme-stats." width="100%" />
+    <img src="github-stats/stats-light.svg" alt="My GitHub statistics, all time since Jul 2023: Stars earned: 109, Commits: 5,567, Pull requests: 169, Issues: 224, Pull request reviews: 1,658, Contributed to (repositories): 58. Rank A (Top 15 %), calculated like on github-readme-stats." width="100%" />
 </picture>
 
 <!-- GITHUB_STATS:end -->
