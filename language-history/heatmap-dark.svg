@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="336" viewBox="0 0 800 336" role="img" aria-labelledby="title desc">
 <title id="title">Coding activity per language over time</title>
-<desc id="desc">Heatmap of the lines of code I changed per month and language, Aug 2023 to Dec 2026. Most changed overall: TypeScript (212,778 lines), JavaScript (36,116 lines), C (10,485 lines). 2023: mostly TypeScript; 2024: mostly TypeScript; 2025: mostly TypeScript; 2026: mostly TypeScript.</desc>
+<desc id="desc">Heatmap of the lines of code I changed per month and language, Aug 2023 to Dec 2026. Most changed overall: TypeScript (212,778 lines), JavaScript (36,116 lines), C (10,489 lines). 2023: mostly TypeScript; 2024: mostly TypeScript; 2025: mostly TypeScript; 2026: mostly TypeScript.</desc>
 <rect width="800" height="336" rx="6" fill="#0d1117"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
 <text x="24" y="34.5" fill="#9198a1">Lines changed per month:</text>
@@ -9,13 +9,13 @@
 <rect x="241" y="24" width="14" height="14" rx="2" fill="#184f95"/>
 <text x="260" y="34.5" fill="#f0f6fc">1–27</text>
 <rect x="306" y="24" width="14" height="14" rx="2" fill="#256abf"/>
-<text x="325" y="34.5" fill="#f0f6fc">28–137</text>
+<text x="325" y="34.5" fill="#f0f6fc">28–127</text>
 <rect x="385" y="24" width="14" height="14" rx="2" fill="#3987e5"/>
-<text x="404" y="34.5" fill="#f0f6fc">138–488</text>
+<text x="404" y="34.5" fill="#f0f6fc">128–454</text>
 <rect x="471" y="24" width="14" height="14" rx="2" fill="#6da7ec"/>
-<text x="490" y="34.5" fill="#f0f6fc">489–1.8k</text>
+<text x="490" y="34.5" fill="#f0f6fc">455–1.6k</text>
 <rect x="564" y="24" width="14" height="14" rx="2" fill="#b7d3f6"/>
-<text x="583" y="34.5" fill="#f0f6fc">1.8k–61k</text>
+<text x="583" y="34.5" fill="#f0f6fc">1.6k–61k</text>
 <text x="126" y="84.5" text-anchor="end" fill="#f0f6fc">TypeScript</text>
 <rect x="136" y="72" width="12.341463414634147" height="16" rx="2" fill="#6da7ec"/>
 <rect x="150.34146341463415" y="72" width="12.341463414634147" height="16" rx="2" fill="#256abf"/>
@@ -87,7 +87,7 @@
 <rect x="488.1951219512191" y="92" width="12.341463414634147" height="16" rx="2" fill="#3987e5"/>
 <rect x="502.5365853658532" y="92" width="12.341463414634147" height="16" rx="2" fill="#3987e5"/>
 <rect x="516.8780487804873" y="92" width="12.341463414634147" height="16" rx="2" fill="#256abf"/>
-<rect x="531.2195121951215" y="92" width="12.341463414634147" height="16" rx="2" fill="#6da7ec"/>
+<rect x="531.2195121951215" y="92" width="12.341463414634147" height="16" rx="2" fill="#b7d3f6"/>
 <rect x="545.5609756097557" y="92" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
 <rect x="563.9024390243899" y="92" width="12.341463414634147" height="16" rx="2" fill="#184f95"/>
 <rect x="578.243902439024" y="92" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
@@ -143,7 +143,7 @@
 <rect x="678.6341463414633" y="112" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
 <rect x="692.9756097560975" y="112" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
 <rect x="707.3170731707316" y="112" width="12.341463414634147" height="16" rx="2" fill="#b7d3f6"/>
-<rect x="721.6585365853658" y="112" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
+<rect x="721.6585365853658" y="112" width="12.341463414634147" height="16" rx="2" fill="#184f95"/>
 <text x="744" y="124.5" fill="#9198a1">10k</text>
 <text x="126" y="144.5" text-anchor="end" fill="#f0f6fc">Python</text>
 <rect x="136" y="132" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
@@ -229,7 +229,7 @@
 <rect x="678.6341463414633" y="152" width="12.341463414634147" height="16" rx="2" fill="#3987e5"/>
 <rect x="692.9756097560975" y="152" width="12.341463414634147" height="16" rx="2" fill="#6da7ec"/>
 <rect x="707.3170731707316" y="152" width="12.341463414634147" height="16" rx="2" fill="#6da7ec"/>
-<rect x="721.6585365853658" y="152" width="12.341463414634147" height="16" rx="2" fill="#3987e5"/>
+<rect x="721.6585365853658" y="152" width="12.341463414634147" height="16" rx="2" fill="#6da7ec"/>
 <text x="744" y="164.5" fill="#9198a1">7.4k</text>
 <text x="126" y="184.5" text-anchor="end" fill="#f0f6fc">C++</text>
 <rect x="136" y="172" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
@@ -272,7 +272,7 @@
 <rect x="678.6341463414633" y="172" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
 <rect x="692.9756097560975" y="172" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
 <rect x="707.3170731707316" y="172" width="12.341463414634147" height="16" rx="2" fill="#b7d3f6"/>
-<rect x="721.6585365853658" y="172" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
+<rect x="721.6585365853658" y="172" width="12.341463414634147" height="16" rx="2" fill="#256abf"/>
 <text x="744" y="184.5" fill="#9198a1">3.3k</text>
 <text x="126" y="204.5" text-anchor="end" fill="#f0f6fc">PHP</text>
 <rect x="136" y="192" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
@@ -443,7 +443,7 @@
 <rect x="664.2926829268291" y="252" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
 <rect x="678.6341463414633" y="252" width="12.341463414634147" height="16" rx="2" fill="#184f95"/>
 <rect x="692.9756097560975" y="252" width="12.341463414634147" height="16" rx="2" fill="#184f95"/>
-<rect x="707.3170731707316" y="252" width="12.341463414634147" height="16" rx="2" fill="#256abf"/>
+<rect x="707.3170731707316" y="252" width="12.341463414634147" height="16" rx="2" fill="#3987e5"/>
 <rect x="721.6585365853658" y="252" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
 <text x="744" y="264.5" fill="#9198a1">468</text>
 <text x="136" y="286" fill="#9198a1">2023</text>

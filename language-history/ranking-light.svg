@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-labelledby="title desc">
 <title id="title">Most used languages</title>
-<desc id="desc">Bar chart of the languages I write the most, measured by the lines of code I changed: TypeScript 74.8 % (212,778 lines), JavaScript 12.7 % (36,116 lines), C 3.7 % (10,485 lines), Python 2.6 % (7,465 lines), CSS 2.6 % (7,405 lines), C++ 1.2 % (3,300 lines), PHP 1.1 % (3,014 lines), HTML 1.1 % (3,003 lines), Dockerfile 0.1 % (367 lines), Other 0.2 % (468 lines).</desc>
+<desc id="desc">Bar chart of the languages I write the most, measured by the lines of code I changed: TypeScript 74.8 % (212,778 lines), JavaScript 12.7 % (36,116 lines), C 3.7 % (10,489 lines), Python 2.6 % (7,465 lines), CSS 2.6 % (7,405 lines), C++ 1.2 % (3,334 lines), PHP 1.1 % (3,014 lines), HTML 1.1 % (3,003 lines), Dockerfile 0.1 % (367 lines), Other 0.2 % (468 lines).</desc>
 <rect width="800" height="300" rx="6" fill="#ffffff"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
 <text x="126" y="35.5" text-anchor="end" fill="#1f2328">TypeScript</text>
@@ -30,7 +30,7 @@
 <text x="776" y="131.5" text-anchor="end" fill="#59636e">7.4k lines</text>
 <text x="126" y="155.5" text-anchor="end" fill="#1f2328">C++</text>
 <rect x="136" y="144" width="528" height="14" rx="2" fill="#eff2f5"/>
-<rect x="136" y="144" width="8.2" height="14" rx="2" fill="#1c5cab"/>
+<rect x="136" y="144" width="8.3" height="14" rx="2" fill="#1c5cab"/>
 <text x="674" y="155.5" fill="#1f2328">1.2 %</text>
 <text x="776" y="155.5" text-anchor="end" fill="#59636e">3.3k lines</text>
 <text x="126" y="179.5" text-anchor="end" fill="#1f2328">PHP</text>
