@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="364" viewBox="0 0 800 364" role="img" aria-labelledby="title desc">
 <title id="title">npm downloads per month</title>
-<desc id="desc">Stacked bar chart of the monthly npm downloads of my packages, Feb 2024 to Nov 2026. 1,638 downloads in the last 30 days, 26,519 in total: prettier-es5 18,923, fetch-loading 4,822, wcag-compliant-accessible-library 1,566, accessible-color-contrast 1,208. Busiest month: Nov 2026 with 1,852 downloads.</desc>
+<desc id="desc">Stacked bar chart of the monthly npm downloads of my packages, Feb 2024 to Nov 2026. 1,715 downloads in the last 30 days, 26,598 in total: prettier-es5 18,970, fetch-loading 4,846, wcag-compliant-accessible-library 1,571, accessible-color-contrast 1,211. Busiest month: Nov 2026 with 1,852 downloads.</desc>
 <rect width="800" height="364" rx="6" fill="#ffffff"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
-<text x="24" y="30" fill="#1f2328"><tspan font-weight="600">1,638</tspan> downloads in the last 30 days · <tspan font-weight="600">26,519</tspan> since Feb 2024</text>
+<text x="24" y="30" fill="#1f2328"><tspan font-weight="600">1,715</tspan> downloads in the last 30 days · <tspan font-weight="600">26,598</tspan> since Feb 2024</text>
 <rect x="24" y="44" width="12" height="12" rx="2" fill="#2a78d6"/>
-<text x="42" y="54.5" fill="#1f2328">accessible-color-contrast <tspan fill="#59636e">1,208</tspan></text>
+<text x="42" y="54.5" fill="#1f2328">accessible-color-contrast <tspan fill="#59636e">1,211</tspan></text>
 <rect x="404" y="44" width="12" height="12" rx="2" fill="#eb6834"/>
-<text x="422" y="54.5" fill="#1f2328">fetch-loading <tspan fill="#59636e">4,822</tspan></text>
+<text x="422" y="54.5" fill="#1f2328">fetch-loading <tspan fill="#59636e">4,846</tspan></text>
 <rect x="24" y="66" width="12" height="12" rx="2" fill="#1baf7a"/>
-<text x="42" y="76.5" fill="#1f2328">prettier-es5 <tspan fill="#59636e">18,923</tspan></text>
+<text x="42" y="76.5" fill="#1f2328">prettier-es5 <tspan fill="#59636e">18,970</tspan></text>
 <rect x="404" y="66" width="12" height="12" rx="2" fill="#eda100"/>
-<text x="422" y="76.5" fill="#1f2328">wcag-compliant-accessible-library <tspan fill="#59636e">1,566</tspan></text>
+<text x="422" y="76.5" fill="#1f2328">wcag-compliant-accessible-library <tspan fill="#59636e">1,571</tspan></text>
 <line x1="68" x2="776" y1="304" y2="304" stroke="#59636e" stroke-width="1"/>
 <text x="60" y="308" text-anchor="end" fill="#59636e">0</text>
 <line x1="68" x2="776" y1="254" y2="254" stroke="#eff2f5" stroke-width="1"/>
@@ -124,10 +124,10 @@
 <rect x="716.6529411764706" y="230.7" width="14.576470588235294" height="66.69999999999999" fill="#eb6834"/>
 <rect x="716.6529411764706" y="163.4" width="14.576470588235294" height="65.29999999999998" fill="#1baf7a"/>
 <rect x="716.6529411764706" y="159.8" width="14.576470588235294" height="1.5999999999999943" fill="#eda100"/>
-<rect x="737.4764705882353" y="299.5" width="14.576470588235294" height="4.5" fill="#2a78d6"/>
-<rect x="737.4764705882353" y="259" width="14.576470588235294" height="38.5" fill="#eb6834"/>
-<rect x="737.4764705882353" y="188.5" width="14.576470588235294" height="68.5" fill="#1baf7a"/>
-<path d="M737.4764705882353 186.5V185.4Q737.4764705882353 181.4 741.4764705882353 181.4H748.0529411764707Q752.0529411764707 181.4 752.0529411764707 185.4V186.5Z" fill="#eda100"/>
+<rect x="737.4764705882353" y="299.2" width="14.576470588235294" height="4.800000000000011" fill="#2a78d6"/>
+<rect x="737.4764705882353" y="256.3" width="14.576470588235294" height="40.89999999999998" fill="#eb6834"/>
+<rect x="737.4764705882353" y="181.1" width="14.576470588235294" height="73.20000000000002" fill="#1baf7a"/>
+<path d="M737.4764705882353 179.1V177.5Q737.4764705882353 173.5 741.4764705882353 173.5H748.0529411764707Q752.0529411764707 173.5 752.0529411764707 177.5V179.1Z" fill="#eda100"/>
 <rect x="758.3000000000001" y="271.2" width="14.576470588235294" height="32.80000000000001" fill="#2a78d6"/>
 <rect x="758.3000000000001" y="225.2" width="14.576470588235294" height="44" fill="#eb6834"/>
 <rect x="758.3000000000001" y="143.7" width="14.576470588235294" height="79.5" fill="#1baf7a"/>
