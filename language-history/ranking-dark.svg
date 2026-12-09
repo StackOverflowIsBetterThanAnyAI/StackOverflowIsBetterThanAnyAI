@@ -1,47 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-labelledby="title desc">
 <title id="title">Most used languages</title>
-<desc id="desc">Bar chart of the languages I write the most, measured by the lines of code I changed: TypeScript 74.8 % (212,778 lines), JavaScript 12.7 % (36,116 lines), C 3.7 % (10,489 lines), Python 2.6 % (7,465 lines), CSS 2.6 % (7,405 lines), C++ 1.2 % (3,334 lines), PHP 1.1 % (3,014 lines), HTML 1.1 % (3,003 lines), Dockerfile 0.1 % (367 lines), Other 0.2 % (468 lines).</desc>
+<desc id="desc">Bar chart of the languages I write the most, measured by the lines of code I changed: TypeScript 72.4 % (212,778 lines), JavaScript 12.3 % (36,116 lines), C 6.6 % (19,412 lines), Python 2.5 % (7,465 lines), CSS 2.5 % (7,405 lines), C++ 1.3 % (3,908 lines), PHP 1.0 % (3,014 lines), HTML 1.0 % (3,003 lines), Dockerfile 0.1 % (367 lines), Other 0.2 % (468 lines).</desc>
 <rect width="800" height="300" rx="6" fill="#0d1117"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
 <text x="126" y="35.5" text-anchor="end" fill="#f0f6fc">TypeScript</text>
 <rect x="136" y="24" width="528" height="14" rx="2" fill="#161b22"/>
 <rect x="136" y="24" width="528.0" height="14" rx="2" fill="#6da7ec"/>
-<text x="674" y="35.5" fill="#f0f6fc">74.8 %</text>
+<text x="674" y="35.5" fill="#f0f6fc">72.4 %</text>
 <text x="776" y="35.5" text-anchor="end" fill="#9198a1">213k lines</text>
 <text x="126" y="59.5" text-anchor="end" fill="#f0f6fc">JavaScript</text>
 <rect x="136" y="48" width="528" height="14" rx="2" fill="#161b22"/>
 <rect x="136" y="48" width="89.6" height="14" rx="2" fill="#6da7ec"/>
-<text x="674" y="59.5" fill="#f0f6fc">12.7 %</text>
+<text x="674" y="59.5" fill="#f0f6fc">12.3 %</text>
 <text x="776" y="59.5" text-anchor="end" fill="#9198a1">36k lines</text>
 <text x="126" y="83.5" text-anchor="end" fill="#f0f6fc">C</text>
 <rect x="136" y="72" width="528" height="14" rx="2" fill="#161b22"/>
-<rect x="136" y="72" width="26.0" height="14" rx="2" fill="#6da7ec"/>
-<text x="674" y="83.5" fill="#f0f6fc">3.7 %</text>
-<text x="776" y="83.5" text-anchor="end" fill="#9198a1">10k lines</text>
+<rect x="136" y="72" width="48.2" height="14" rx="2" fill="#6da7ec"/>
+<text x="674" y="83.5" fill="#f0f6fc">6.6 %</text>
+<text x="776" y="83.5" text-anchor="end" fill="#9198a1">19k lines</text>
 <text x="126" y="107.5" text-anchor="end" fill="#f0f6fc">Python</text>
 <rect x="136" y="96" width="528" height="14" rx="2" fill="#161b22"/>
 <rect x="136" y="96" width="18.5" height="14" rx="2" fill="#6da7ec"/>
-<text x="674" y="107.5" fill="#f0f6fc">2.6 %</text>
+<text x="674" y="107.5" fill="#f0f6fc">2.5 %</text>
 <text x="776" y="107.5" text-anchor="end" fill="#9198a1">7.5k lines</text>
 <text x="126" y="131.5" text-anchor="end" fill="#f0f6fc">CSS</text>
 <rect x="136" y="120" width="528" height="14" rx="2" fill="#161b22"/>
 <rect x="136" y="120" width="18.4" height="14" rx="2" fill="#6da7ec"/>
-<text x="674" y="131.5" fill="#f0f6fc">2.6 %</text>
+<text x="674" y="131.5" fill="#f0f6fc">2.5 %</text>
 <text x="776" y="131.5" text-anchor="end" fill="#9198a1">7.4k lines</text>
 <text x="126" y="155.5" text-anchor="end" fill="#f0f6fc">C++</text>
 <rect x="136" y="144" width="528" height="14" rx="2" fill="#161b22"/>
-<rect x="136" y="144" width="8.3" height="14" rx="2" fill="#6da7ec"/>
-<text x="674" y="155.5" fill="#f0f6fc">1.2 %</text>
-<text x="776" y="155.5" text-anchor="end" fill="#9198a1">3.3k lines</text>
+<rect x="136" y="144" width="9.7" height="14" rx="2" fill="#6da7ec"/>
+<text x="674" y="155.5" fill="#f0f6fc">1.3 %</text>
+<text x="776" y="155.5" text-anchor="end" fill="#9198a1">3.9k lines</text>
 <text x="126" y="179.5" text-anchor="end" fill="#f0f6fc">PHP</text>
 <rect x="136" y="168" width="528" height="14" rx="2" fill="#161b22"/>
 <rect x="136" y="168" width="7.5" height="14" rx="2" fill="#6da7ec"/>
-<text x="674" y="179.5" fill="#f0f6fc">1.1 %</text>
+<text x="674" y="179.5" fill="#f0f6fc">1.0 %</text>
 <text x="776" y="179.5" text-anchor="end" fill="#9198a1">3k lines</text>
 <text x="126" y="203.5" text-anchor="end" fill="#f0f6fc">HTML</text>
 <rect x="136" y="192" width="528" height="14" rx="2" fill="#161b22"/>
 <rect x="136" y="192" width="7.5" height="14" rx="2" fill="#6da7ec"/>
-<text x="674" y="203.5" fill="#f0f6fc">1.1 %</text>
+<text x="674" y="203.5" fill="#f0f6fc">1.0 %</text>
 <text x="776" y="203.5" text-anchor="end" fill="#9198a1">3k lines</text>
 <text x="126" y="227.5" text-anchor="end" fill="#f0f6fc">Dockerfile</text>
 <rect x="136" y="216" width="528" height="14" rx="2" fill="#161b22"/>

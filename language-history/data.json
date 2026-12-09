@@ -1,6 +1,6 @@
 {
     "login": "StackOverflowIsBetterThanAnyAI",
-    "generatedAt": "2026-12-08T14:45:03.204Z",
+    "generatedAt": "2026-12-09T17:06:43.174Z",
     "unit": "lines changed (added + deleted)",
     "repositories": 53,
     "months": {
@@ -210,8 +210,8 @@
         },
         "2026-12": {
             "TypeScript": 170,
-            "C++": 34,
-            "C": 4,
+            "C": 8927,
+            "C++": 608,
             "JavaScript": 3089,
             "CSS": 488,
             "HTML": 180
