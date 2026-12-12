@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="336" viewBox="0 0 800 336" role="img" aria-labelledby="title desc">
 <title id="title">Coding activity per language over time</title>
-<desc id="desc">Heatmap of the lines of code I changed per month and language, Aug 2023 to Dec 2026. Most changed overall: TypeScript (215,928 lines), JavaScript (36,171 lines), C (19,412 lines). 2023: mostly TypeScript; 2024: mostly TypeScript; 2025: mostly TypeScript; 2026: mostly TypeScript.</desc>
+<desc id="desc">Heatmap of the lines of code I changed per month and language, Aug 2023 to Dec 2026. Most changed overall: TypeScript (217,645 lines), JavaScript (36,171 lines), C (19,412 lines). 2023: mostly TypeScript; 2024: mostly TypeScript; 2025: mostly TypeScript; 2026: mostly TypeScript.</desc>
 <rect width="800" height="336" rx="6" fill="#0d1117"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
 <text x="24" y="34.5" fill="#9198a1">Lines changed per month:</text>
@@ -58,7 +58,7 @@
 <rect x="692.9756097560975" y="72" width="12.341463414634147" height="16" rx="2" fill="#b7d3f6"/>
 <rect x="707.3170731707316" y="72" width="12.341463414634147" height="16" rx="2" fill="#b7d3f6"/>
 <rect x="721.6585365853658" y="72" width="12.341463414634147" height="16" rx="2" fill="#b7d3f6"/>
-<text x="744" y="84.5" fill="#9198a1">216k</text>
+<text x="744" y="84.5" fill="#9198a1">218k</text>
 <text x="126" y="104.5" text-anchor="end" fill="#f0f6fc">JavaScript</text>
 <rect x="136" y="92" width="12.341463414634147" height="16" rx="2" fill="#256abf"/>
 <rect x="150.34146341463415" y="92" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
@@ -187,7 +187,7 @@
 <rect x="692.9756097560975" y="132" width="12.341463414634147" height="16" rx="2" fill="#6da7ec"/>
 <rect x="707.3170731707316" y="132" width="12.341463414634147" height="16" rx="2" fill="#6da7ec"/>
 <rect x="721.6585365853658" y="132" width="12.341463414634147" height="16" rx="2" fill="#6da7ec"/>
-<text x="744" y="144.5" fill="#9198a1">7.5k</text>
+<text x="744" y="144.5" fill="#9198a1">7.6k</text>
 <text x="126" y="164.5" text-anchor="end" fill="#f0f6fc">Python</text>
 <rect x="136" y="152" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
 <rect x="150.34146341463415" y="152" width="12.341463414634147" height="16" rx="2" fill="#161b22"/>
