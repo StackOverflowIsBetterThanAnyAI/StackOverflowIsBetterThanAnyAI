@@ -129,6 +129,15 @@ How often my npm packages are downloaded per month:
 
 <br>
 
+## 🔥 My Coding Year 2026
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="my-coding-year.png" />
+    <img src="my-coding-year-light.png" alt="" width="100%" />
+</picture>
+
+<br>
+
 ## 📫 Contact
 
 You can reach me on [LinkedIn](https://www.linkedin.com/in/michael-m%C3%BCnzenhofer-31a092270/).
