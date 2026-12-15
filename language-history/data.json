@@ -1,20 +1,9 @@
 {
     "login": "StackOverflowIsBetterThanAnyAI",
-    "generatedAt": "2026-12-14T19:47:22.496Z",
+    "generatedAt": "2026-12-15T23:32:48.732Z",
     "unit": "lines changed (added + deleted)",
-    "repositories": 54,
+    "repositories": 53,
     "months": {
-        "2023-08": {
-            "CSS": 259,
-            "TypeScript": 642,
-            "HTML": 86,
-            "JavaScript": 34
-        },
-        "2023-09": {
-            "HTML": 28,
-            "CSS": 385,
-            "TypeScript": 50
-        },
         "2024-01": {
             "TypeScript": 60533,
             "JavaScript": 37
@@ -22,11 +11,6 @@
         "2024-02": {
             "JavaScript": 10,
             "TypeScript": 399
-        },
-        "2024-04": {
-            "TypeScript": 124,
-            "CSS": 57,
-            "HTML": 2
         },
         "2024-05": {
             "TypeScript": 1042,
@@ -41,11 +25,11 @@
             "HTML": 318
         },
         "2024-07": {
-            "CSS": 497,
-            "TypeScript": 844,
-            "JavaScript": 3209,
-            "HTML": 80,
-            "Python": 866
+            "JavaScript": 3175,
+            "TypeScript": 381,
+            "HTML": 76,
+            "Python": 866,
+            "CSS": 83
         },
         "2024-08": {
             "TypeScript": 2282,
@@ -81,15 +65,14 @@
             "CSS": 95
         },
         "2025-03": {
-            "CSS": 4,
             "TypeScript": 214,
             "JavaScript": 64,
             "Python": 654
         },
         "2025-04": {
-            "JavaScript": 2065,
-            "TypeScript": 8101,
-            "CSS": 141,
+            "TypeScript": 7946,
+            "JavaScript": 1962,
+            "CSS": 119,
             "HTML": 18,
             "Python": 822
         },
@@ -127,8 +110,8 @@
             "Python": 752
         },
         "2025-11": {
-            "TypeScript": 2502,
-            "JavaScript": 1833,
+            "JavaScript": 1831,
+            "TypeScript": 2494,
             "CSS": 138,
             "Python": 147,
             "C++": 297,
@@ -162,11 +145,11 @@
             "Dockerfile": 10
         },
         "2026-07": {
-            "Dockerfile": 84,
-            "JavaScript": 81,
-            "TypeScript": 8421,
-            "CSS": 97,
+            "Dockerfile": 65,
+            "TypeScript": 8204,
             "HTML": 29,
+            "JavaScript": 71,
+            "CSS": 87,
             "Python": 667
         },
         "2026-08": {
@@ -187,11 +170,11 @@
             "Twig": 24
         },
         "2026-10": {
-            "JavaScript": 2500,
-            "TypeScript": 13826,
-            "HTML": 40,
-            "CSS": 795,
-            "Dockerfile": 158,
+            "HTML": 24,
+            "CSS": 100,
+            "TypeScript": 13490,
+            "JavaScript": 1877,
+            "Dockerfile": 156,
             "PHP": 2018,
             "Shell": 16
         },
@@ -209,13 +192,13 @@
             "C++": 3003
         },
         "2026-12": {
-            "TypeScript": 5354,
+            "TypeScript": 5369,
+            "JavaScript": 3148,
             "C": 8927,
             "C++": 608,
-            "JavaScript": 3144,
             "CSS": 703,
-            "HTML": 182,
-            "Dockerfile": 38
+            "HTML": 183,
+            "Dockerfile": 39
         }
     }
 }
