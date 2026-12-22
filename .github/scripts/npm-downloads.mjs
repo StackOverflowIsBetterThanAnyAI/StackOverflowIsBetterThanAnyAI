@@ -65,7 +65,7 @@ const collectData = async () => {
 }
 
 const prepare = (data) => {
-    // only complete months, the current one would always look like a drop
+    // the bars only show complete months, the current one would always look like a drop
     const lastMonth = new Date(data.generatedAt.slice(0, 7) + '-01T00:00:00Z')
     lastMonth.setUTCMonth(lastMonth.getUTCMonth() - 1)
     const end = lastMonth.toISOString().slice(0, 7)
@@ -81,14 +81,15 @@ const prepare = (data) => {
         name: p.name,
         slot: i,
         values: columns.map((c) => p.months[c] || 0),
+        // the totals include the current month, so they change every day
+        total: Object.values(p.months).reduce((a, b) => a + b, 0),
     }))
-    for (const s of series) s.total = s.values.reduce((a, b) => a + b, 0)
     const monthTotals = columns.map((_, i) => series.reduce((s, x) => s + x.values[i], 0))
     return {
         columns,
         series,
         monthTotals,
-        total: monthTotals.reduce((a, b) => a + b, 0),
+        total: series.reduce((sum, x) => sum + x.total, 0),
         last30Days: data.packages.reduce((s, p) => s + p.last30Days, 0),
     }
 }
@@ -177,7 +178,7 @@ const renderSvg = (p, theme, title, desc) => {
     })
 
     out.push(
-        `<text x="24" y="${height - 14}" fill="${t.muted}">Downloads per complete month, from the npm registry. They include automated installs such as CI runs and mirrors.</text>`,
+        `<text x="24" y="${height - 14}" fill="${t.muted}">Bars show complete months, totals are updated daily. Data from the npm registry, including automated installs (CI, mirrors).</text>`,
         '</g>',
         '</svg>',
         ''
