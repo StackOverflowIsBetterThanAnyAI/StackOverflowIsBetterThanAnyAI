@@ -91,7 +91,7 @@ How often my npm packages are downloaded per month:
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="language-history/ranking-dark.svg" />
-    <img src="language-history/ranking-light.svg" alt="Bar chart of the languages I write the most, measured by the lines of code I changed: TypeScript 73.3 % (215,982 lines), JavaScript 12.0 % (35,369 lines), C 6.6 % (19,412 lines), Python 2.5 % (7,465 lines), CSS 2.0 % (5,774 lines), C++ 1.3 % (3,908 lines), PHP 1.0 % (3,014 lines), HTML 1.0 % (2,870 lines), Dockerfile 0.1 % (385 lines), Other 0.2 % (468 lines)." width="100%" />
+    <img src="language-history/ranking-light.svg" alt="Bar chart of the languages I write the most, measured by the lines of code I changed: TypeScript 73.3 % (215,982 lines), JavaScript 12.0 % (35,378 lines), C 6.6 % (19,412 lines), Python 2.5 % (7,465 lines), CSS 2.0 % (5,774 lines), C++ 1.3 % (3,908 lines), PHP 1.0 % (3,014 lines), HTML 1.0 % (2,870 lines), Dockerfile 0.1 % (385 lines), Other 0.2 % (468 lines)." width="100%" />
 </picture>
 
 <!-- LANGUAGE_RANKING:end -->
@@ -102,7 +102,7 @@ How often my npm packages are downloaded per month:
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="language-history/heatmap-dark.svg" />
-    <img src="language-history/heatmap-light.svg" alt="Heatmap of the lines of code I changed per month and language, Jan 2024 to Dec 2026. Most changed overall: TypeScript (215,982 lines), JavaScript (35,369 lines), C (19,412 lines). 2024: mostly TypeScript; 2025: mostly TypeScript; 2026: mostly TypeScript." width="100%" />
+    <img src="language-history/heatmap-light.svg" alt="Heatmap of the lines of code I changed per month and language, Jan 2024 to Dec 2026. Most changed overall: TypeScript (215,982 lines), JavaScript (35,378 lines), C (19,412 lines). 2024: mostly TypeScript; 2025: mostly TypeScript; 2026: mostly TypeScript." width="100%" />
 </picture>
 
 <!-- LANGUAGE_HISTORY:end -->
