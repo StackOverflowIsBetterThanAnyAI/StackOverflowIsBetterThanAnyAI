@@ -1,11 +1,11 @@
 {
     "user": "muenzi01",
-    "generatedAt": "2026-12-21T11:11:26.602Z",
+    "generatedAt": "2026-12-22T09:51:49.731Z",
     "packages": [
         {
             "name": "accessible-color-contrast",
             "created": "2025-04-05T11:43:29.945Z",
-            "last30Days": 151,
+            "last30Days": 149,
             "months": {
                 "2025-04": 168,
                 "2025-05": 27,
@@ -63,7 +63,7 @@
         {
             "name": "prettier-es5",
             "created": "2024-05-08T08:59:38.035Z",
-            "last30Days": 889,
+            "last30Days": 876,
             "months": {
                 "2024-05": 151,
                 "2024-06": 16,
@@ -102,7 +102,7 @@
         {
             "name": "wcag-compliant-accessible-library",
             "created": "2024-02-03T15:28:29.866Z",
-            "last30Days": 290,
+            "last30Days": 285,
             "months": {
                 "2024-02": 70,
                 "2024-03": 9,
