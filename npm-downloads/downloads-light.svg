@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="364" viewBox="0 0 800 364" role="img" aria-labelledby="title desc">
 <title id="title">npm downloads per month</title>
-<desc id="desc">Stacked bar chart of the monthly npm downloads of my packages, Feb 2024 to Nov 2026. 1,943 downloads in the last 30 days, 28,212 in total: prettier-es5 19,815, fetch-loading 5,395, wcag-compliant-accessible-library 1,672, accessible-color-contrast 1,330. Busiest month: Nov 2026 with 1,852 downloads.</desc>
+<desc id="desc">Stacked bar chart of the monthly npm downloads of my packages, Feb 2024 to Nov 2026. 1,943 downloads in the last 30 days, 28,238 in total: prettier-es5 19,835, fetch-loading 5,397, wcag-compliant-accessible-library 1,674, accessible-color-contrast 1,332. Busiest month: Nov 2026 with 1,852 downloads.</desc>
 <rect width="800" height="364" rx="6" fill="#ffffff"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
-<text x="24" y="30" fill="#1f2328"><tspan font-weight="600">1,943</tspan> downloads in the last 30 days · <tspan font-weight="600">28,212</tspan> since Feb 2024</text>
+<text x="24" y="30" fill="#1f2328"><tspan font-weight="600">1,943</tspan> downloads in the last 30 days · <tspan font-weight="600">28,238</tspan> since Feb 2024</text>
 <rect x="24" y="44" width="12" height="12" rx="2" fill="#2a78d6"/>
-<text x="42" y="54.5" fill="#1f2328">accessible-color-contrast <tspan fill="#59636e">1,330</tspan></text>
+<text x="42" y="54.5" fill="#1f2328">accessible-color-contrast <tspan fill="#59636e">1,332</tspan></text>
 <rect x="404" y="44" width="12" height="12" rx="2" fill="#eb6834"/>
-<text x="422" y="54.5" fill="#1f2328">fetch-loading <tspan fill="#59636e">5,395</tspan></text>
+<text x="422" y="54.5" fill="#1f2328">fetch-loading <tspan fill="#59636e">5,397</tspan></text>
 <rect x="24" y="66" width="12" height="12" rx="2" fill="#1baf7a"/>
-<text x="42" y="76.5" fill="#1f2328">prettier-es5 <tspan fill="#59636e">19,815</tspan></text>
+<text x="42" y="76.5" fill="#1f2328">prettier-es5 <tspan fill="#59636e">19,835</tspan></text>
 <rect x="404" y="66" width="12" height="12" rx="2" fill="#eda100"/>
-<text x="422" y="76.5" fill="#1f2328">wcag-compliant-accessible-library <tspan fill="#59636e">1,672</tspan></text>
+<text x="422" y="76.5" fill="#1f2328">wcag-compliant-accessible-library <tspan fill="#59636e">1,674</tspan></text>
 <line x1="68" x2="776" y1="304" y2="304" stroke="#59636e" stroke-width="1"/>
 <text x="60" y="308" text-anchor="end" fill="#59636e">0</text>
 <line x1="68" x2="776" y1="254" y2="254" stroke="#eff2f5" stroke-width="1"/>
