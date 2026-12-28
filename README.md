@@ -113,15 +113,15 @@ How often my npm packages are downloaded per month:
 
 [![Codewars badge of Michael](https://www.codewars.com/users/muenzi01/badges/large)](https://www.codewars.com/users/muenzi01)
 
--   **Leaderboard Position**: #3330 <!-- CODEWARS_LEADERBOARD -->
--   **Challenges Completed**: 1022 <!-- CODEWARS_COMPLETED -->
--   **Honor Percentile**: Top 0.430% <!-- CODEWARS_PERCENTILE -->
+-   **Leaderboard Position**: #3319 <!-- CODEWARS_LEADERBOARD -->
+-   **Challenges Completed**: 1024 <!-- CODEWARS_COMPLETED -->
+-   **Honor Percentile**: Top 0.429% <!-- CODEWARS_PERCENTILE -->
 
 ### My Top 3 Languages
 
 <!-- CODEWARS_LANGUAGE_RANKS:start -->
 
--   **JavaScript**: 3 kyu (score 3058)
+-   **JavaScript**: 3 kyu (score 3064)
 -   **TypeScript**: 5 kyu (score 375)
 -   **Python**: 6 kyu (score 138)
 
