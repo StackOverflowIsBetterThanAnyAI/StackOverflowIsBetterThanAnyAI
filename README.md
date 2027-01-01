@@ -113,7 +113,7 @@ How often my npm packages are downloaded per month:
 
 [![Codewars badge of Michael](https://www.codewars.com/users/muenzi01/badges/large)](https://www.codewars.com/users/muenzi01)
 
--   **Leaderboard Position**: #3295 <!-- CODEWARS_LEADERBOARD -->
+-   **Leaderboard Position**: #3296 <!-- CODEWARS_LEADERBOARD -->
 -   **Challenges Completed**: 1033 <!-- CODEWARS_COMPLETED -->
 -   **Honor Percentile**: Top 0.425% <!-- CODEWARS_PERCENTILE -->
 
